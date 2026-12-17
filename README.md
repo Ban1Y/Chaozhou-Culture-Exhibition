@@ -10,7 +10,7 @@
 [![Vite](https://img.shields.io/badge/Vite-3.0-646cff?logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Vue Router](https://img.shields.io/badge/Vue_Router-4.1-42b883?logo=vue.js&logoColor=white)](https://router.vuejs.org/)
 [![Element Plus](https://img.shields.io/badge/Element_Plus-2.4-409eff?logo=element&logoColor=white)](https://element-plus.org/)
-[![Style](https://img.shields.io/badge/Style-%E6%96%B0%E4%B8%AD%E5%BC%8F%E5%B1%95%E9%99%88-b5382e)](docs/前端优化与美化方案.md)
+![Style](https://img.shields.io/badge/Style-%E6%96%B0%E4%B8%AD%E5%BC%8F%E5%B1%95%E9%99%88-b5382e)
 
 **纯前端 · 零后端依赖 · 响应式适配 · 可访问性友好**
 
@@ -220,7 +220,6 @@ location / {
 ```text
 .
 ├── docs/
-│   ├── 前端优化与美化方案.md     # 项目扫描诊断、优化路线与验收清单
 │   └── screenshots/              # README 展示截图（桌面端 / 移动端 / 整页长图）
 ├── public/                       # favicon 等静态资源
 ├── src/
@@ -257,12 +256,6 @@ location / {
 - **Element Plus 按需引入**：组件与样式由 `unplugin-vue-components` / `unplugin-auto-import` 自动引入，无需在 `main.js` 全量注册。
 - **页面不重复导航与页脚**：统一由 `App.vue` 提供，页面根元素只负责自身内容。
 - **路由别名兼容**：`/heritage` 为规范路径，同时通过 alias 兼容旧的 `/Intangible-cultural-heritage-techniques` 与 `/intangible-heritage`。
-
----
-
-## 文档
-
-- [前端优化与美化方案](docs/前端优化与美化方案.md)：项目原始扫描诊断、P0–P3 优化路线图、逐页美化方案与验收清单（含完成状态标记）。
 
 ---
 

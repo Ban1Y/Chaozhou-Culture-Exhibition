@@ -1,0 +1,111 @@
+/* ============================================================
+   Element Plus 主题接管（按需引入时 EP 样式会后加载，
+   因此用 html / 双类提高优先级，确保覆盖不依赖加载顺序）
+   ============================================================ */
+html:root {
+  --el-color-primary: var(--c-red);
+  --el-color-primary-light-3: #c65a50;
+  --el-color-primary-light-5: #d98b83;
+  --el-color-primary-light-7: #e9b8b3;
+  --el-color-primary-light-8: #f0cdc9;
+  --el-color-primary-light-9: var(--c-red-soft);
+  --el-color-primary-dark-2: #8e2b23;
+
+  --el-text-color-primary: var(--c-ink);
+  --el-text-color-regular: var(--c-ink-2);
+  --el-text-color-secondary: var(--c-ink-3);
+  --el-border-color: var(--c-line-strong);
+  --el-border-color-light: var(--c-line);
+  --el-border-color-lighter: var(--c-line);
+  --el-fill-color-blank: var(--c-surface);
+  --el-bg-color: var(--c-surface);
+  --el-border-radius-base: 10px;
+  --el-font-family: var(--font-sans);
+}
+
+/* 胶囊按钮 */
+html .el-button {
+  border-radius: 999px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  transition:
+    transform var(--dur) var(--ease-out),
+    box-shadow var(--dur) var(--ease-out),
+    background-color var(--dur) var(--ease-out),
+    border-color var(--dur) var(--ease-out),
+    color var(--dur) var(--ease-out);
+}
+
+html .el-button.el-button--primary {
+  --el-button-bg-color: var(--c-red);
+  --el-button-border-color: var(--c-red);
+  --el-button-hover-bg-color: #9f2f26;
+  --el-button-hover-border-color: #9f2f26;
+  --el-button-active-bg-color: var(--c-red-deep);
+  --el-button-active-border-color: var(--c-red-deep);
+  --el-button-text-color: #fff;
+  --el-button-hover-text-color: #fff;
+  box-shadow: 0 10px 24px -12px rgba(181, 56, 46, 0.65);
+}
+
+html .el-button.el-button--primary:hover,
+html .el-button.el-button--primary:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px -12px rgba(181, 56, 46, 0.7);
+}
+
+html .el-button.el-button--primary.is-plain {
+  --el-button-bg-color: transparent;
+  --el-button-border-color: rgba(181, 56, 46, 0.55);
+  --el-button-text-color: var(--c-red);
+  --el-button-hover-bg-color: var(--c-red);
+  --el-button-hover-border-color: var(--c-red);
+  --el-button-hover-text-color: #fff;
+  box-shadow: none;
+}
+
+html .el-button.is-round {
+  padding-inline: 26px;
+}
+
+/* 弹窗：去掉默认内边距，由业务内容自控 */
+html .el-dialog.el-dialog {
+  padding: 0;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--c-paper);
+}
+
+html .el-dialog .el-dialog__header {
+  padding: 0;
+  margin: 0;
+}
+
+html .el-dialog .el-dialog__headerbtn {
+  top: 14px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(31, 26, 23, 0.45);
+  z-index: 3;
+}
+
+html .el-dialog .el-dialog__headerbtn .el-dialog__close {
+  color: #fff;
+  font-size: 18px;
+}
+
+html .el-dialog .el-dialog__headerbtn:hover {
+  background: rgba(31, 26, 23, 0.7);
+}
+
+html .el-dialog .el-dialog__body {
+  padding: 0;
+}
+
+html .el-overlay {
+  background-color: rgba(31, 26, 23, 0.62);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}

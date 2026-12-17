@@ -1,0 +1,66 @@
+/* ============================================================
+   设计令牌 —— 「新中式展陈」：宣纸 · 朱砂 · 描金 · 墨青
+   ============================================================ */
+:root {
+  /* 底色 */
+  --c-paper: #faf6ef;
+  --c-paper-2: #f3ecdf;
+  --c-paper-3: #ece2d2;
+  --c-surface: #ffffff;
+  --c-ink-deep: #1f1a17;
+
+  /* 文字 */
+  --c-ink: #2a2420;
+  --c-ink-2: #5c534c;
+  --c-ink-3: #8c8178;
+
+  /* 主色：朱砂 */
+  --c-red: #b5382e;
+  --c-red-deep: #7c1f1a;
+  --c-red-soft: #f4e3df;
+
+  /* 辅色：描金 · 瓷青 */
+  --c-gold: #c9a063;
+  --c-gold-soft: #e9d7b8;
+  --c-teal: #2f5d62;
+  --c-teal-soft: #e2eceb;
+
+  /* 线条 */
+  --c-line: rgba(42, 36, 32, 0.1);
+  --c-line-strong: rgba(42, 36, 32, 0.18);
+  --c-line-invert: rgba(255, 255, 255, 0.16);
+
+  /* 字体 */
+  --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-sans: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+
+  /* 字号（流体） */
+  --fs-display: clamp(2.4rem, 6vw, 4.5rem);
+  --fs-h1: clamp(2rem, 4.5vw, 3.25rem);
+  --fs-h2: clamp(1.6rem, 3vw, 2.35rem);
+  --fs-h3: 1.25rem;
+  --fs-body: 1rem;
+  --fs-sm: 0.875rem;
+  --fs-xs: 0.78rem;
+
+  /* 布局 */
+  --space-section: clamp(56px, 8vw, 112px);
+  --container: 1200px;
+  --header-h: 72px;
+
+  /* 圆角 · 阴影 */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --shadow-card: 0 1px 2px rgba(42, 36, 32, 0.04), 0 12px 32px -12px rgba(42, 36, 32, 0.18);
+  --shadow-card-hover: 0 2px 4px rgba(42, 36, 32, 0.06), 0 24px 48px -16px rgba(124, 31, 26, 0.28);
+  --shadow-soft: 0 8px 24px -12px rgba(42, 36, 32, 0.2);
+
+  /* 动效 */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 0.35s;
+
+  /* 纸纹噪点（内联 SVG，< 1KB） */
+  --paper-noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E");
+}
